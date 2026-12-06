@@ -1,0 +1,61 @@
+
+--- Step 1: Book ---
+[PASS] new book is available
+[PASS] getters return the stored data
+[PASS] borrow succeeds
+[PASS] second borrow fails, state unchanged, reason reported
+[PASS] return succeeds
+[PASS] second return fails, state unchanged, reason reported
+[PASS] display shows status as text
+
+--- Validation rules ---
+[PASS] empty title rejected
+[PASS] title made of spaces rejected
+[PASS] author made of spaces rejected
+[PASS] year 0 rejected
+[PASS] negative year rejected
+[PASS] semicolon in title rejected
+[PASS] semicolon in author rejected
+[PASS] very long title rejected
+[PASS] e-book size 0 rejected
+[PASS] negative e-book size rejected
+[PASS] valid book accepted
+
+--- Step 2: EBook ---
+[PASS] e-book information correct
+[PASS] display shows type and size
+[PASS] virtual methods overridden
+[PASS] download displays messages
+[PASS] download does not change loan status
+[PASS] e-book can be borrowed
+[PASS] e-book can be returned
+[PASS] e-book file line
+
+--- Step 3: Library ---
+[PASS] empty library is reported
+[PASS] items placed in the right collections
+[PASS] paper books listed before e-books
+[PASS] items numbered from 1
+[PASS] search finds 2 items across both categories
+[PASS] absent author: explicit message
+[PASS] search is case-sensitive
+[PASS] borrow first paper book
+[PASS] repeat borrow refused
+[PASS] return first paper book
+[PASS] repeat return refused
+[PASS] borrow second e-book
+[PASS] number too large refused
+[PASS] number 0 refused (displayed numbers start at 1)
+[PASS] negative number refused
+[PASS] last valid number accepted
+[PASS] borrowing in an empty category refused
+
+--- Step 5: saving ---
+[PASS] saving an empty library succeeds
+[PASS] empty library gives an empty file
+[PASS] file contains four lines
+[PASS] lines have the correct format and statuses
+[PASS] each save replaces the previous content
+[PASS] unwritable location: failure reported
+
+Result: 49 passed, 0 failed.

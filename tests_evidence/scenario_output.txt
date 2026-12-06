@@ -1,0 +1,198 @@
+Library Management Application
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: The library is empty.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Title: Author: Year: Paper book added: 'Voyage au phare'.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Title: Author: Year: Paper book added: 'Les chemins du matin'.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Title: Author: Year: Size in MB: E-book added: 'Carnets du large'.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Title: Author: Year: Size in MB: E-book added: 'Les jardins de demain'.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Available
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+E-books:
+  1. E-book | Carnets du large | Camille Laurent | 2021 | Available | Size: 3.2 MB
+  2. E-book | Les jardins de demain | Alex Martin | 2023 | Available | Size: 4.8 MB
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Author (exact name, case-sensitive): Results for author 'Camille Laurent':
+  Paper book no. 1: Paper book | Voyage au phare | Camille Laurent | 2020 | Available
+  E-book no. 1: E-book | Carnets du large | Camille Laurent | 2021 | Available | Size: 3.2 MB
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Author (exact name, case-sensitive): No result: no item found for author 'Unknown Author'.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Available
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+Item number: Borrowed: 'Voyage au phare' by Camille Laurent.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Borrowed
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+Item number: Cannot borrow 'Voyage au phare': it is already borrowed.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Borrowed
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+Item number: Returned: 'Voyage au phare' by Camille Laurent.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Available
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+Item number: Cannot return 'Voyage au phare': it is not borrowed.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: E-books:
+  1. E-book | Carnets du large | Camille Laurent | 2021 | Available | Size: 3.2 MB
+  2. E-book | Les jardins de demain | Alex Martin | 2023 | Available | Size: 4.8 MB
+Item number: Borrowed: 'Les jardins de demain' by Alex Martin.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Category: 1) Paper book  2) E-book
+Category: E-books:
+  1. E-book | Carnets du large | Camille Laurent | 2021 | Available | Size: 3.2 MB
+  2. E-book | Les jardins de demain | Alex Martin | 2023 | Borrowed | Size: 4.8 MB
+Item number: Error: invalid number 99. Choose a number between 1 and 2.
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Paper books:
+  1. Paper book | Voyage au phare | Camille Laurent | 2020 | Available
+  2. Paper book | Les chemins du matin | Alex Martin | 2022 | Available
+E-books:
+  1. E-book | Carnets du large | Camille Laurent | 2021 | Available | Size: 3.2 MB
+  2. E-book | Les jardins de demain | Alex Martin | 2023 | Borrowed | Size: 4.8 MB
+
+===== LIBRARY MENU =====
+1. Add a paper book
+2. Add an e-book
+3. Display all items
+4. Search by author
+5. Borrow an item
+6. Return an item
+0. Save and quit
+Your choice: Library saved to 'library.txt' (4 item(s)).
+Goodbye!

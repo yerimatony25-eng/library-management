@@ -1,0 +1,23 @@
+Error: unknown choice. Enter a number from 0 to 6.
+Error: unknown choice. Enter a number from 0 to 6.
+Error: unknown choice. Enter a number from 0 to 6.
+Error: unknown choice. Enter a number from 0 to 6.
+Error: Title cannot be empty or made only of spaces.
+Error: Year must be a strictly positive integer.
+Error: Title cannot contain a semicolon (;).
+Error: the year must be a whole number (digits only).
+Error: Size must be a number greater than 0 MB (maximum 1000000 MB).
+Error: Size must be a number greater than 0 MB (maximum 1000000 MB).
+Error: the size must be a number, for example 3.2.
+Error: Title is too long (maximum 100 characters).
+Error: the category must be 1 (paper book) or 2 (e-book).
+Error: the category must be 1 (paper book) or 2 (e-book).
+  (no item)
+Paper book added: 'Test'.
+Item number: Error: the item number must be a whole number.
+Item number: Error: invalid number 0. Choose a number between 1 and 1.
+Item number: Error: invalid number -2. Choose a number between 1 and 1.
+Item number: Error: the item number must be a whole number.
+Author (exact name, case-sensitive): No result: no item found for author ''.
+Library saved to 'errors_library.txt' (1 item(s)).
+Goodbye!
